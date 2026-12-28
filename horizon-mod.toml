@@ -1,0 +1,11 @@
+id = "contorno_bloco"
+name = "Contorno de Bloco"
+version = "1.0.0"
+description = "Contorno no bloco que voce mira, com cor e grossura ajustaveis."
+authors = ["Jogador"]
+api = "0.1"
+side = "client"
+capabilities = ["render", "game-read", "ui", "storage"]
+experimental = ["render", "ui"]
+minecraft = "26.3"
+license = "MIT"
